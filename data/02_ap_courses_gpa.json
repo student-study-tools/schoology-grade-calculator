@@ -1,0 +1,268 @@
+[
+  {
+    "course_name": "AP Calculus AB",
+    "department": "Math",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 6 FRQs (calculator and non-calculator parts)",
+    "college_credit_equivalent": "1 semester Calculus I"
+  },
+  {
+    "course_name": "AP Calculus BC",
+    "department": "Math",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 6 FRQs (includes series and parametric topics)",
+    "college_credit_equivalent": "2 semesters Calculus I and II"
+  },
+  {
+    "course_name": "AP Statistics",
+    "department": "Math",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 6 FRQs (including 1 investigative task)",
+    "college_credit_equivalent": "1 semester non-calculus statistics"
+  },
+  {
+    "course_name": "AP Precalculus",
+    "department": "Math",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 4 FRQs (functions, trig, modeling)",
+    "college_credit_equivalent": "1 semester college precalculus"
+  },
+  {
+    "course_name": "AP Computer Science A",
+    "department": "STEM",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 4 Java code-writing FRQs",
+    "college_credit_equivalent": "1 semester intro CS (OOP in Java)"
+  },
+  {
+    "course_name": "AP Computer Science Principles",
+    "department": "STEM",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "Create Performance Task + MCQ exam",
+    "college_credit_equivalent": "1 semester CS concepts survey"
+  },
+  {
+    "course_name": "AP Biology",
+    "department": "Science",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 6 FRQs (2 long data/lab, 4 short conceptual)",
+    "college_credit_equivalent": "2 semesters intro biology with lab"
+  },
+  {
+    "course_name": "AP Chemistry",
+    "department": "Science",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 7 FRQs (3 long, 4 short quantitative/lab)",
+    "college_credit_equivalent": "2 semesters general chemistry with lab"
+  },
+  {
+    "course_name": "AP Environmental Science",
+    "department": "Science",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 3 FRQs (design investigation, analyze problem, math)",
+    "college_credit_equivalent": "1 semester environmental science"
+  },
+  {
+    "course_name": "AP Physics 1",
+    "department": "Science",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 4 FRQs (algebra-based mechanics/fluids)",
+    "college_credit_equivalent": "1 semester algebra-based physics"
+  },
+  {
+    "course_name": "AP Physics 2",
+    "department": "Science",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 4 FRQs (algebra-based thermo/E&M/optics)",
+    "college_credit_equivalent": "1 semester algebra-based physics II"
+  },
+  {
+    "course_name": "AP Physics C: Mechanics",
+    "department": "Science",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 4 calculus-based mechanics FRQs",
+    "college_credit_equivalent": "1 semester calculus-based physics I"
+  },
+  {
+    "course_name": "AP Physics C: Electricity & Magnetism",
+    "department": "Science",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 4 calculus-based E&M FRQs",
+    "college_credit_equivalent": "1 semester calculus-based physics II"
+  },
+  {
+    "course_name": "AP US History (APUSH)",
+    "department": "History",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 3 SAQs + DBQ + LEQ",
+    "college_credit_equivalent": "2 semesters US history survey"
+  },
+  {
+    "course_name": "AP World History: Modern",
+    "department": "History",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 3 SAQs + DBQ + LEQ",
+    "college_credit_equivalent": "2 semesters modern world history"
+  },
+  {
+    "course_name": "AP European History",
+    "department": "History",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 3 SAQs + DBQ + LEQ",
+    "college_credit_equivalent": "2 semesters European history survey"
+  },
+  {
+    "course_name": "AP US Government & Politics",
+    "department": "Social Science",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 4 FRQs (concept, data, SCOTUS, argument)",
+    "college_credit_equivalent": "1 semester American government"
+  },
+  {
+    "course_name": "AP Comparative Government",
+    "department": "Social Science",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 4 FRQs (concept, data, comparative, argument)",
+    "college_credit_equivalent": "1 semester comparative politics"
+  },
+  {
+    "course_name": "AP Macroeconomics",
+    "department": "Social Science",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 3 FRQs (1 long graph/policy, 2 short)",
+    "college_credit_equivalent": "1 semester intro macroeconomics"
+  },
+  {
+    "course_name": "AP Microeconomics",
+    "department": "Social Science",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 3 FRQs (1 long market/graph, 2 short)",
+    "college_credit_equivalent": "1 semester intro microeconomics"
+  },
+  {
+    "course_name": "AP Human Geography",
+    "department": "Social Science",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 3 spatial/data FRQs",
+    "college_credit_equivalent": "1 semester intro human geography"
+  },
+  {
+    "course_name": "AP Psychology",
+    "department": "Social Science",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 2 FRQs (article analysis, evidence-based question)",
+    "college_credit_equivalent": "1 semester intro psychology"
+  },
+  {
+    "course_name": "AP English Language",
+    "department": "English",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 3 essays (Synthesis, Rhetorical, Argument)",
+    "college_credit_equivalent": "1 semester college composition"
+  },
+  {
+    "course_name": "AP English Literature",
+    "department": "English",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 3 essays (Poetry, Prose, Literary Argument)",
+    "college_credit_equivalent": "1 semester intro literary analysis"
+  },
+  {
+    "course_name": "AP Spanish Language",
+    "department": "Languages",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + email reply, argumentative essay, audio/speaking",
+    "college_credit_equivalent": "Intermediate college Spanish sequence"
+  },
+  {
+    "course_name": "AP Spanish Literature",
+    "department": "Languages",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 4 FRQs (text analysis, comparison, theme)",
+    "college_credit_equivalent": "1 semester intro Spanish literature"
+  },
+  {
+    "course_name": "AP French Language",
+    "department": "Languages",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + email reply, argumentative essay, audio/speaking",
+    "college_credit_equivalent": "Intermediate college French sequence"
+  },
+  {
+    "course_name": "AP German Language",
+    "department": "Languages",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + email reply, argumentative essay, audio/speaking",
+    "college_credit_equivalent": "Intermediate college German sequence"
+  },
+  {
+    "course_name": "AP Chinese Language",
+    "department": "Languages",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ listening/reading + typed FRQs + spoken tasks",
+    "college_credit_equivalent": "Intermediate college Mandarin sequence"
+  },
+  {
+    "course_name": "AP Japanese Language",
+    "department": "Languages",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ listening/reading + typed FRQs + spoken tasks",
+    "college_credit_equivalent": "Intermediate college Japanese sequence"
+  },
+  {
+    "course_name": "AP Latin",
+    "department": "Languages",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + translation, analytical essay, short answers",
+    "college_credit_equivalent": "Intermediate Latin literature"
+  },
+  {
+    "course_name": "AP Italian Language",
+    "department": "Languages",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + email reply, argumentative essay, audio/speaking",
+    "college_credit_equivalent": "Intermediate college Italian sequence"
+  },
+  {
+    "course_name": "AP Art History",
+    "department": "Arts",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + 6 free-response visual and contextual essays",
+    "college_credit_equivalent": "1 to 2 semesters survey of art history"
+  },
+  {
+    "course_name": "AP Music Theory",
+    "department": "Arts",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "MCQ + harmonic dictation, part-writing, sight-singing",
+    "college_credit_equivalent": "1 to 2 semesters intro music theory"
+  },
+  {
+    "course_name": "AP 2-D Art and Design",
+    "department": "Arts",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "Portfolio submission (Sustained Investigation + Selected Works)",
+    "college_credit_equivalent": "1 semester intro 2-D design studio"
+  },
+  {
+    "course_name": "AP Drawing",
+    "department": "Arts",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "Portfolio submission (Sustained Investigation + Selected Works)",
+    "college_credit_equivalent": "1 semester intro drawing studio"
+  },
+  {
+    "course_name": "AP Seminar",
+    "department": "Capstone",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "Team project + individual research paper + MCQ/essay exam",
+    "college_credit_equivalent": "1 semester seminar/writing"
+  },
+  {
+    "course_name": "AP Research",
+    "department": "Capstone",
+    "typical_ap_weight": "+1.0 quality point (5.0 scale)",
+    "exam_structure": "4,000-5,000 word academic paper + presentation + oral defense",
+    "college_credit_equivalent": "1 semester research methods"
+  }
+]

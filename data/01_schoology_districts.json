@@ -1,0 +1,352 @@
+[
+  {
+    "district_name": "Los Angeles Unified (LAUSD)",
+    "state": "California",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (California; confirm catalog rules)"
+  },
+  {
+    "district_name": "Houston ISD",
+    "state": "Texas",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Texas; confirm catalog rules)"
+  },
+  {
+    "district_name": "Fairfax County Public Schools",
+    "state": "Virginia",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Virginia; confirm catalog rules)"
+  },
+  {
+    "district_name": "Miami-Dade County Public Schools",
+    "state": "Florida",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Florida; confirm catalog rules)"
+  },
+  {
+    "district_name": "Clark County School District",
+    "state": "Nevada",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 4.8 Weighted",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Nevada; confirm catalog rules)"
+  },
+  {
+    "district_name": "Austin ISD",
+    "state": "Texas",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Texas; confirm catalog rules)"
+  },
+  {
+    "district_name": "Dallas ISD",
+    "state": "Texas",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Texas; confirm catalog rules)"
+  },
+  {
+    "district_name": "Cypress-Fairbanks ISD",
+    "state": "Texas",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 6.0 Scale",
+    "weighting_note": "District uses a 6.0-scale weighted AP tier; verify rank-only vs transcript GPA"
+  },
+  {
+    "district_name": "Frisco ISD",
+    "state": "Texas",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 6.0 Scale",
+    "weighting_note": "District uses a 6.0-scale weighted AP tier; verify rank-only vs transcript GPA"
+  },
+  {
+    "district_name": "Plano ISD",
+    "state": "Texas",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Texas; confirm catalog rules)"
+  },
+  {
+    "district_name": "Katy ISD",
+    "state": "Texas",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Texas; confirm catalog rules)"
+  },
+  {
+    "district_name": "Round Rock ISD",
+    "state": "Texas",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Texas; confirm catalog rules)"
+  },
+  {
+    "district_name": "San Diego Unified",
+    "state": "California",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (California; confirm catalog rules)"
+  },
+  {
+    "district_name": "Palo Alto Unified (PAUSD)",
+    "state": "California",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (California; confirm catalog rules)"
+  },
+  {
+    "district_name": "Cupertino Union / FUHSD",
+    "state": "California",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (California; confirm catalog rules)"
+  },
+  {
+    "district_name": "Montgomery County Public Schools",
+    "state": "Maryland",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Maryland; confirm catalog rules)"
+  },
+  {
+    "district_name": "Loudoun County Public Schools",
+    "state": "Virginia",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Virginia; confirm catalog rules)"
+  },
+  {
+    "district_name": "Prince William County Schools",
+    "state": "Virginia",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Virginia; confirm catalog rules)"
+  },
+  {
+    "district_name": "Baltimore County Public Schools",
+    "state": "Maryland",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Maryland; confirm catalog rules)"
+  },
+  {
+    "district_name": "Howard County Public Schools",
+    "state": "Maryland",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Maryland; confirm catalog rules)"
+  },
+  {
+    "district_name": "Philadelphia School District",
+    "state": "Pennsylvania",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Pennsylvania; confirm catalog rules)"
+  },
+  {
+    "district_name": "Pittsburgh Public Schools",
+    "state": "Pennsylvania",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Pennsylvania; confirm catalog rules)"
+  },
+  {
+    "district_name": "Columbus City Schools",
+    "state": "Ohio",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Ohio; confirm catalog rules)"
+  },
+  {
+    "district_name": "Dublin City Schools",
+    "state": "Ohio",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Ohio; confirm catalog rules)"
+  },
+  {
+    "district_name": "Minneapolis Public Schools",
+    "state": "Minnesota",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Minnesota; confirm catalog rules)"
+  },
+  {
+    "district_name": "St. Paul Public Schools",
+    "state": "Minnesota",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Minnesota; confirm catalog rules)"
+  },
+  {
+    "district_name": "Cherry Creek School District",
+    "state": "Colorado",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Colorado; confirm catalog rules)"
+  },
+  {
+    "district_name": "Denver Public Schools",
+    "state": "Colorado",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Colorado; confirm catalog rules)"
+  },
+  {
+    "district_name": "Jefferson County (Jeffco)",
+    "state": "Colorado",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Colorado; confirm catalog rules)"
+  },
+  {
+    "district_name": "Fulton County Schools",
+    "state": "Georgia",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Georgia; confirm catalog rules)"
+  },
+  {
+    "district_name": "Cobb County School District",
+    "state": "Georgia",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Georgia; confirm catalog rules)"
+  },
+  {
+    "district_name": "Gwinnett County Public Schools",
+    "state": "Georgia",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Georgia; confirm catalog rules)"
+  },
+  {
+    "district_name": "DeKalb County School District",
+    "state": "Georgia",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Georgia; confirm catalog rules)"
+  },
+  {
+    "district_name": "Wake County Public Schools",
+    "state": "North Carolina",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (North Carolina; confirm catalog rules)"
+  },
+  {
+    "district_name": "Charlotte-Mecklenburg Schools",
+    "state": "North Carolina",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (North Carolina; confirm catalog rules)"
+  },
+  {
+    "district_name": "Nashville Metro Public Schools",
+    "state": "Tennessee",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Tennessee; confirm catalog rules)"
+  },
+  {
+    "district_name": "Memphis-Shelby County Schools",
+    "state": "Tennessee",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Tennessee; confirm catalog rules)"
+  },
+  {
+    "district_name": "Indianapolis Public Schools",
+    "state": "Indiana",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Indiana; confirm catalog rules)"
+  },
+  {
+    "district_name": "Carmel Clay Schools",
+    "state": "Indiana",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Indiana; confirm catalog rules)"
+  },
+  {
+    "district_name": "Chicago Public Schools",
+    "state": "Illinois",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Illinois; confirm catalog rules)"
+  },
+  {
+    "district_name": "New Trier Township HSD",
+    "state": "Illinois",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Illinois; confirm catalog rules)"
+  },
+  {
+    "district_name": "Seattle Public Schools",
+    "state": "Washington",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Washington; confirm catalog rules)"
+  },
+  {
+    "district_name": "Bellevue School District",
+    "state": "Washington",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Washington; confirm catalog rules)"
+  },
+  {
+    "district_name": "Lake Washington SD",
+    "state": "Washington",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Washington; confirm catalog rules)"
+  },
+  {
+    "district_name": "Portland Public Schools",
+    "state": "Oregon",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Oregon; confirm catalog rules)"
+  },
+  {
+    "district_name": "Salt Lake City School District",
+    "state": "Utah",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Utah; confirm catalog rules)"
+  },
+  {
+    "district_name": "Alpine School District",
+    "state": "Utah",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Utah; confirm catalog rules)"
+  },
+  {
+    "district_name": "Detroit Public Schools",
+    "state": "Michigan",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Michigan; confirm catalog rules)"
+  },
+  {
+    "district_name": "Ann Arbor Public Schools",
+    "state": "Michigan",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Michigan; confirm catalog rules)"
+  },
+  {
+    "district_name": "Mesa Public Schools",
+    "state": "Arizona",
+    "school_level": "K-12",
+    "gpa_scale": "4.0 / 5.0 AP",
+    "weighting_note": "Standard 4.0 unweighted / 5.0 weighted AP benchmark (Arizona; confirm catalog rules)"
+  }
+]

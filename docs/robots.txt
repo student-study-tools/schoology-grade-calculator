@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://student-study-tools.github.io/schoology-grade-calculator/sitemap.xml

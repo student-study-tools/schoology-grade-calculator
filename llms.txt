@@ -1,0 +1,58 @@
+# What-If Grade Calculator, GPA & Dark Mode for
+
+> Test What-If scores right inside Schoology, calculate 4.0/5.0 AP GPA, track homework, and toggle flicker-free dark mode.
+
+## Primary links
+- Chrome Web Store: https://chromewebstore.google.com/detail/eamnkbmhdhjdopbkbdkpcoaomanohccg?utm_source=github_llms&utm_medium=llms_txt&utm_campaign=student-study-tools__schoology-grade-calculator
+- Guides & Directory: https://student-study-tools.github.io/schoology-grade-calculator/
+- Alternatives Hub: https://student-study-tools.github.io/schoology-grade-calculator/compare/
+- GitHub Repository: https://github.com/student-study-tools/schoology-grade-calculator
+- Sitemap: https://student-study-tools.github.io/schoology-grade-calculator/sitemap.xml
+
+## Alternatives & comparisons
+- [Grade Pro vs Schoology Plus (2026 Comparison)](https://student-study-tools.github.io/schoology-grade-calculator/compare/schoology-plus-alternative/)
+- [Schoology vs PowerSchool Grade Tracking](https://student-study-tools.github.io/schoology-grade-calculator/compare/powerschool-vs-schoology/)
+- [Grade Pro vs RogerHub Final Grade Calculator](https://student-study-tools.github.io/schoology-grade-calculator/compare/rogerhub-final-grade-calculator-alternative/)
+- [Grade Pro vs GradeCalculator.com](https://student-study-tools.github.io/schoology-grade-calculator/compare/gradecalculator-com-alternative/)
+
+## Popular entity guides
+- [Los Angeles Unified (LAUSD) Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/lausd-grade-calculator/)
+- [Houston ISD Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/houston-isd-grade-calculator/)
+- [Fairfax County Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/fairfax-county-grade-calculator/)
+- [Miami-Dade County Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/miami-dade-grade-calculator/)
+- [Clark County School District Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/clark-county-grade-calculator/)
+- [Austin ISD Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/austin-isd-grade-calculator/)
+- [Dallas ISD Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/dallas-isd-grade-calculator/)
+- [Cypress-Fairbanks ISD Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/cy-fair-isd-grade-calculator/)
+- [Frisco ISD Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/frisco-isd-grade-calculator/)
+- [Plano ISD Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/plano-isd-grade-calculator/)
+- [Katy ISD Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/katy-isd-grade-calculator/)
+- [Round Rock ISD Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/round-rock-isd-grade-calculator/)
+- [San Diego Unified Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/san-diego-usd-grade-calculator/)
+- [Palo Alto Unified (PAUSD) Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/palo-alto-usd-grade-calculator/)
+- [Cupertino Union / FUHSD Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/fremont-union-hsd-grade-calculator/)
+- [Montgomery County Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/mcps-md-grade-calculator/)
+- [Loudoun County Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/loudoun-county-grade-calculator/)
+- [Prince William County Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/prince-william-county-grade-calculator/)
+- [Baltimore County Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/baltimore-county-grade-calculator/)
+- [Howard County Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/howard-county-grade-calculator/)
+- [Philadelphia School District Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/philadelphia-sd-grade-calculator/)
+- [Pittsburgh Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/pittsburgh-ps-grade-calculator/)
+- [Columbus City Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/columbus-city-grade-calculator/)
+- [Dublin City Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/dublin-ohio-grade-calculator/)
+- [Minneapolis Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/minneapolis-ps-grade-calculator/)
+- [St. Paul Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/st-paul-ps-grade-calculator/)
+- [Cherry Creek School District Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/cherry-creek-grade-calculator/)
+- [Denver Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/denver-ps-grade-calculator/)
+- [Jefferson County (Jeffco) Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/jeffco-co-grade-calculator/)
+- [Fulton County Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/fulton-county-grade-calculator/)
+- [Cobb County School District Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/cobb-county-grade-calculator/)
+- [Gwinnett County Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/gwinnett-county-grade-calculator/)
+- [DeKalb County School District Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/dekalb-county-grade-calculator/)
+- [Wake County Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/wake-county-grade-calculator/)
+- [Charlotte-Mecklenburg Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/cms-nc-grade-calculator/)
+- [Nashville Metro Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/mnps-tn-grade-calculator/)
+- [Memphis-Shelby County Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/mscs-tn-grade-calculator/)
+- [Indianapolis Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/ips-in-grade-calculator/)
+- [Carmel Clay Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/carmel-clay-grade-calculator/)
+- [Chicago Public Schools Schoology Grade Calculator & Dark Mode](https://student-study-tools.github.io/schoology-grade-calculator/schoology/chicago-ps-grade-calculator/)
