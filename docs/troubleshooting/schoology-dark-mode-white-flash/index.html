@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Fix Flickering Schoology Dark Mode in Chrome</title>
-  <meta name="description" content="Why CSS-late themes flash white and how Grade Pro applies dark mode before paint." />
+  <meta name="description" content="Stop jarring bright white page flashes when opening or refreshing Schoology tabs at night with early-injected dark mode styling." />
   <link rel="canonical" href="https://student-study-tools.github.io/schoology-grade-calculator/troubleshooting/schoology-dark-mode-white-flash/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Fix Flickering Schoology Dark Mode in Chrome" />
-  <meta property="og:description" content="Why CSS-late themes flash white and how Grade Pro applies dark mode before paint." />
+  <meta property="og:description" content="Stop jarring bright white page flashes when opening or refreshing Schoology tabs at night with early-injected dark mode styling." />
   <meta property="og:url" content="https://student-study-tools.github.io/schoology-grade-calculator/troubleshooting/schoology-dark-mode-white-flash/" />
   <meta property="og:image" content="https://student-study-tools.github.io/schoology-grade-calculator/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@700&family=Spectral:wght@400;500&family=Libre+Franklin:wght@500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Grade Pro for Schoology","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://student-study-tools.github.io/schoology-grade-calculator/","installUrl":"https://chromewebstore.google.com/detail/eamnkbmhdhjdopbkbdkpcoaomanohccg","downloadUrl":"https://chromewebstore.google.com/detail/eamnkbmhdhjdopbkbdkpcoaomanohccg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"What-If grade calculator, 4.0/5.0 AP GPA, checklist & dark mode for Schoology","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"7"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why did Schoology flash white between clicking courses?","acceptedAnswer":{"@type":"Answer","text":"Late CSS injection or conflicting global dark-mode extensions repaint the page after initial load."}},{"@type":"Question","name":"Does disabling Dark Reader on Schoology help?","acceptedAnswer":{"@type":"Answer","text":"Yes. Using one dedicated Schoology theme prevents double-inversion glitches and flickering."}},{"@type":"Question","name":"Does it affect grade calculations?","acceptedAnswer":{"@type":"Answer","text":"No. Visual styling stays separate from grade math."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free from the Chrome Web Store."}},{"@type":"Question","name":"Does it work on Chromebooks?","acceptedAnswer":{"@type":"Answer","text":"Yes. Runs smoothly on ChromeOS."}},{"@type":"Question","name":"Can I toggle back to light mode?","acceptedAnswer":{"@type":"Answer","text":"Yes. Switch anytime in one click."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>Stop White Flashes When Loading Schoology Dark Mode</h1>
-        <p class="lead">Why CSS-late themes flash white and how Grade Pro applies dark mode before paint.</p>
+        <p class="lead">Stop jarring bright white page flashes when opening or refreshing Schoology tabs at night with early-injected dark mode styling.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/eamnkbmhdhjdopbkbdkpcoaomanohccg?utm_source=github_pages&amp;utm_medium=guide_hero&amp;utm_campaign=student-study-tools__schoology-grade-calculator&amp;utm_content=troubleshooting-schoology-dark-mode-white-flash" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Guide</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (7)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Guide</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome workflow guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,10 +84,39 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+      <div class="section-head">
+        <h2>Key things to know</h2>
+        <p>Updated December 2026 for Grade Pro in Chrome. Follow these practical guidelines inside Chrome, Edge, or Brave to save time and avoid common mistakes.</p>
+      </div>
+    <div class="grid-2">
+      <div class="well"><h3>Why white flashes happen</h3><p>Extensions that load CSS late wait until the full page paints white before inverting colors.</p></div>
+      <div class="well"><h3>Early stylesheet injection</h3><p>Applying dark surfaces right as the tab loads keeps transitions calm across course pages.</p></div>
+      <div class="well"><h3>Check conflicting theme plugins</h3><p>Running two dark-mode extensions simultaneously causes flickering and unreadable text.</p></div>
+      <div class="well"><h3>Clear stale tab caches once</h3><p>Reload Schoology once after turning off duplicate theme extensions.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+      <div class="section-head">
+        <h2>Fix Schoology dark-mode flicker</h2>
+        <p>Run through these quick checks in Chrome. Use this quick reference every time you work through this workflow inside your browser tab.</p>
+      </div>
+    <ul class="checklist">
+          <li>Open chrome://extensions and disable duplicate dark-mode extensions on schoology.com.</li>
+          <li>Keep one dedicated flicker-free Schoology dark theme active.</li>
+          <li>Verify assignment links and grade percentages remain high-contrast.</li>
+          <li>Refresh open Schoology tabs once after changing settings.</li>
+          <li>Toggle off temporarily if printing a clean black-on-white page.</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install Grade Pro</h3><p>Add Grade Pro for Schoology free from the <a href="https://chromewebstore.google.com/detail/eamnkbmhdhjdopbkbdkpcoaomanohccg?utm_source=github_pages&amp;utm_medium=guide_steps-inline&amp;utm_campaign=student-study-tools__schoology-grade-calculator&amp;utm_content=troubleshooting-schoology-dark-mode-white-flash" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
+      <li class="well"><h3>2. Open the target page</h3><p>Load any supported page in a regular Chrome, Edge, or Brave tab.</p></li>
       <li class="well"><h3>3. Run in one click</h3><p>Test What-If assignment and final exam scores inside Schoology, track unweighted 4.0 and weighted 5.0 AP GPA, and turn on flicker-free dark mode. Includes guides for 50 US districts and all 38 AP courses.</p></li>
     </ol>
     <div class="more-row">
@@ -96,7 +126,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Why did Schoology flash white between clicking courses?</h3><p>Late CSS injection or conflicting global dark-mode extensions repaint the page after initial load.</p></div>
+      <div class="faq-item"><h3>Does disabling Dark Reader on Schoology help?</h3><p>Yes. Using one dedicated Schoology theme prevents double-inversion glitches and flickering.</p></div>
+      <div class="faq-item"><h3>Does it affect grade calculations?</h3><p>No. Visual styling stays separate from grade math.</p></div>
+      <div class="faq-item"><h3>Is it free?</h3><p>Yes. Free from the Chrome Web Store.</p></div>
+      <div class="faq-item"><h3>Does it work on Chromebooks?</h3><p>Yes. Runs smoothly on ChromeOS.</p></div>
+      <div class="faq-item"><h3>Can I toggle back to light mode?</h3><p>Yes. Switch anytime in one click.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into related guides.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../schoology/lausd-grade-calculator/"><span class="dir-name">Los Angeles Unified (LAUSD)</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../schoology/houston-isd-grade-calculator/"><span class="dir-name">Houston ISD</span><span class="dir-meta"></span></a>

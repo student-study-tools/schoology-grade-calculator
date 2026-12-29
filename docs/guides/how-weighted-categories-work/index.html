@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>How Schoology Weighted Grades Work (With Examples)</title>
-  <meta name="description" content="Stop guessing why a small quiz dropped your grade 4%. Simple breakdown of weighted grading." />
+  <meta name="description" content="Understand how Schoology weighted grading categories (tests, quizzes, labs, homework) calculate your real average so missing scores never surprise you." />
   <link rel="canonical" href="https://student-study-tools.github.io/schoology-grade-calculator/guides/how-weighted-categories-work/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="How Schoology Weighted Grades Work (With Examples)" />
-  <meta property="og:description" content="Stop guessing why a small quiz dropped your grade 4%. Simple breakdown of weighted grading." />
+  <meta property="og:description" content="Understand how Schoology weighted grading categories (tests, quizzes, labs, homework) calculate your real average so missing scores never surprise you." />
   <meta property="og:url" content="https://student-study-tools.github.io/schoology-grade-calculator/guides/how-weighted-categories-work/" />
   <meta property="og:image" content="https://student-study-tools.github.io/schoology-grade-calculator/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@700&family=Spectral:wght@400;500&family=Libre+Franklin:wght@500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Grade Pro for Schoology","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://student-study-tools.github.io/schoology-grade-calculator/","installUrl":"https://chromewebstore.google.com/detail/eamnkbmhdhjdopbkbdkpcoaomanohccg","downloadUrl":"https://chromewebstore.google.com/detail/eamnkbmhdhjdopbkbdkpcoaomanohccg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"What-If grade calculator, 4.0/5.0 AP GPA, checklist & dark mode for Schoology","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"7"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why did my Schoology grade drop suddenly after one test?","acceptedAnswer":{"@type":"Answer","text":"If the test category had no grades yet, its weight was redistributed until that first exam posted."}},{"@type":"Question","name":"Do more points in homework override exam weight?","acceptedAnswer":{"@type":"Answer","text":"No. In weighted gradebooks, total points only compare assignments inside the same category."}},{"@type":"Question","name":"Can Schoology Grade Calculator read my category weights?","acceptedAnswer":{"@type":"Answer","text":"Yes. Runs What-If simulations directly inside your Schoology grade tab."}},{"@type":"Question","name":"What if my class uses total points instead?","acceptedAnswer":{"@type":"Answer","text":"Total-points classes divide earned points by possible points across everything equally."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free from the Chrome Web Store."}},{"@type":"Question","name":"Is grade math run locally?","acceptedAnswer":{"@type":"Answer","text":"Yes. Calculations stay inside your browser."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>Total Points vs Weighted Categories in Schoology Explained</h1>
-        <p class="lead">Stop guessing why a small quiz dropped your grade 4%. Simple breakdown of weighted grading.</p>
+        <p class="lead">Understand how Schoology weighted grading categories (tests, quizzes, labs, homework) calculate your real average so missing scores never surprise you.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/eamnkbmhdhjdopbkbdkpcoaomanohccg?utm_source=github_pages&amp;utm_medium=pillar_hero&amp;utm_campaign=student-study-tools__schoology-grade-calculator&amp;utm_content=guides-how-weighted-categories-work" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Pillar</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (7)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Pillar</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome workflow guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,10 +84,39 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+      <div class="section-head">
+        <h2>Key things to know</h2>
+        <p>Updated December 2026 for Grade Pro in Chrome. Follow these practical guidelines inside Chrome, Edge, or Brave to save time and avoid common mistakes.</p>
+      </div>
+    <div class="grid-2">
+      <div class="well"><h3>How weighted averages work</h3><p>Each category gets a fixed percentage weight (for example Exams 50%, Labs 30%, Homework 20%). Your course grade sums each category&#x27;s average times its weight.</p></div>
+      <div class="well"><h3>Empty categories scale temporarily</h3><p>Until the first exam is graded, Schoology scales remaining active categories up to 100%; which causes big swings when the first test posts.</p></div>
+      <div class="well"><h3>Why points differ across buckets</h3><p>A 10-point quiz in a 50% category can outweigh a 50-point poster in a 10% homework category.</p></div>
+      <div class="well"><h3>Always check syllabus math</h3><p>Verify weights match your teacher&#x27;s printed syllabus at the start of each term.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+      <div class="section-head">
+        <h2>Weighted category sanity check</h2>
+        <p>Run through these quick checks in Chrome. Use this quick reference every time you work through this workflow inside your browser tab.</p>
+      </div>
+    <ul class="checklist">
+          <li>Confirm every category weight adds up to 100% on the syllabus.</li>
+          <li>Check if any category still has zero graded assignments.</li>
+          <li>Test adding a hypothetical test score before assuming your early A is locked.</li>
+          <li>Spot missing zeroed assignments pulling an entire bucket down.</li>
+          <li>Re-check final exam weight (often 10% to 20% of semester grade).</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install Grade Pro</h3><p>Add Grade Pro for Schoology free from the <a href="https://chromewebstore.google.com/detail/eamnkbmhdhjdopbkbdkpcoaomanohccg?utm_source=github_pages&amp;utm_medium=pillar_steps-inline&amp;utm_campaign=student-study-tools__schoology-grade-calculator&amp;utm_content=guides-how-weighted-categories-work" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
+      <li class="well"><h3>2. Open the target page</h3><p>Load any supported page in a regular Chrome, Edge, or Brave tab.</p></li>
       <li class="well"><h3>3. Run in one click</h3><p>Test What-If assignment and final exam scores inside Schoology, track unweighted 4.0 and weighted 5.0 AP GPA, and turn on flicker-free dark mode. Includes guides for 50 US districts and all 38 AP courses.</p></li>
     </ol>
     <div class="more-row">
@@ -96,7 +126,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Why did my Schoology grade drop suddenly after one test?</h3><p>If the test category had no grades yet, its weight was redistributed until that first exam posted.</p></div>
+      <div class="faq-item"><h3>Do more points in homework override exam weight?</h3><p>No. In weighted gradebooks, total points only compare assignments inside the same category.</p></div>
+      <div class="faq-item"><h3>Can Schoology Grade Calculator read my category weights?</h3><p>Yes. Runs What-If simulations directly inside your Schoology grade tab.</p></div>
+      <div class="faq-item"><h3>What if my class uses total points instead?</h3><p>Total-points classes divide earned points by possible points across everything equally.</p></div>
+      <div class="faq-item"><h3>Is it free?</h3><p>Yes. Free from the Chrome Web Store.</p></div>
+      <div class="faq-item"><h3>Is grade math run locally?</h3><p>Yes. Calculations stay inside your browser.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into related guides.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../schoology/lausd-grade-calculator/"><span class="dir-name">Los Angeles Unified (LAUSD)</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../schoology/houston-isd-grade-calculator/"><span class="dir-name">Houston ISD</span><span class="dir-meta"></span></a>

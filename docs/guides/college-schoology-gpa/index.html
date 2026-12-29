@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Schoology GPA Tracker for College &amp; High School</title>
-  <meta name="description" content="Check midterm impact and semester GPA without waiting on your registrar." />
+  <meta name="description" content="Track weighted course averages and convert Schoology letter grades into accurate 4.0 semester and cumulative GPA estimates for college apps." />
   <link rel="canonical" href="https://student-study-tools.github.io/schoology-grade-calculator/guides/college-schoology-gpa/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Schoology GPA Tracker for College &amp; High School" />
-  <meta property="og:description" content="Check midterm impact and semester GPA without waiting on your registrar." />
+  <meta property="og:description" content="Track weighted course averages and convert Schoology letter grades into accurate 4.0 semester and cumulative GPA estimates for college apps." />
   <meta property="og:url" content="https://student-study-tools.github.io/schoology-grade-calculator/guides/college-schoology-gpa/" />
   <meta property="og:image" content="https://student-study-tools.github.io/schoology-grade-calculator/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@700&family=Spectral:wght@400;500&family=Libre+Franklin:wght@500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Grade Pro for Schoology","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://student-study-tools.github.io/schoology-grade-calculator/","installUrl":"https://chromewebstore.google.com/detail/eamnkbmhdhjdopbkbdkpcoaomanohccg","downloadUrl":"https://chromewebstore.google.com/detail/eamnkbmhdhjdopbkbdkpcoaomanohccg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"What-If grade calculator, 4.0/5.0 AP GPA, checklist & dark mode for Schoology","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"7"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Schoology automatically show my cumulative GPA?","acceptedAnswer":{"@type":"Answer","text":"Usually no; most districts hide cumulative GPA or display it only inside SIS portals like PowerSchool or Infinite Campus."}},{"@type":"Question","name":"Should I include non-academic electives in core GPA?","acceptedAnswer":{"@type":"Answer","text":"Depends on your target college; many check core academic GPA separately."}},{"@type":"Question","name":"Can I estimate how one class moves my overall GPA?","acceptedAnswer":{"@type":"Answer","text":"Yes. Adjust the course grade inside the calculator to see the exact delta."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free from the Chrome Web Store."}},{"@type":"Question","name":"Are my grades uploaded online?","acceptedAnswer":{"@type":"Answer","text":"No. All grade math runs locally inside Chrome."}},{"@type":"Question","name":"Does it work on Chromebooks?","acceptedAnswer":{"@type":"Answer","text":"Yes. Native ChromeOS support."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>Using Schoology Grade Calculators in College &amp; High School</h1>
-        <p class="lead">Check midterm impact and semester GPA without waiting on your registrar.</p>
+        <p class="lead">Track weighted course averages and convert Schoology letter grades into accurate 4.0 semester and cumulative GPA estimates for college apps.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/eamnkbmhdhjdopbkbdkpcoaomanohccg?utm_source=github_pages&amp;utm_medium=guide_hero&amp;utm_campaign=student-study-tools__schoology-grade-calculator&amp;utm_content=guides-college-schoology-gpa" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Guide</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (7)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Guide</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome workflow guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,10 +84,39 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+      <div class="section-head">
+        <h2>Key things to know</h2>
+        <p>Updated December 2026 for Grade Pro in Chrome. Follow these practical guidelines inside Chrome, Edge, or Brave to save time and avoid common mistakes.</p>
+      </div>
+    <div class="grid-2">
+      <div class="well"><h3>Unweighted 4.0 matters</h3><p>Admissions officers compare students across schools by stripping local weighting quirks back to a 4.0 scale.</p></div>
+      <div class="well"><h3>Include semester credits</h3><p>Full-year core courses typically count twice as much as half-year electives.</p></div>
+      <div class="well"><h3>Check final exam weights</h3><p>Simulate how a strong final exam moves a borderline 88.5% up to an A-.</p></div>
+      <div class="well"><h3>Stay ahead of midterms</h3><p>Catch weak category averages early when there are still graded items left to improve.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+      <div class="section-head">
+        <h2>College GPA tracking checklist</h2>
+        <p>Run through these quick checks in Chrome. Use this quick reference every time you work through this workflow inside your browser tab.</p>
+      </div>
+    <ul class="checklist">
+          <li>List each semester course along with its exact credit value (0.5 or 1.0).</li>
+          <li>Calculate both unweighted 4.0 and weighted 5.0 GPA totals.</li>
+          <li>Double-check whether your school reports A- / B+ plus-minus tiers.</li>
+          <li>Run What-If scenarios before finals week to focus study hours strategically.</li>
+          <li>Always compare estimates against your official counselor transcript.</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install Grade Pro</h3><p>Add Grade Pro for Schoology free from the <a href="https://chromewebstore.google.com/detail/eamnkbmhdhjdopbkbdkpcoaomanohccg?utm_source=github_pages&amp;utm_medium=guide_steps-inline&amp;utm_campaign=student-study-tools__schoology-grade-calculator&amp;utm_content=guides-college-schoology-gpa" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
+      <li class="well"><h3>2. Open the target page</h3><p>Load any supported page in a regular Chrome, Edge, or Brave tab.</p></li>
       <li class="well"><h3>3. Run in one click</h3><p>Test What-If assignment and final exam scores inside Schoology, track unweighted 4.0 and weighted 5.0 AP GPA, and turn on flicker-free dark mode. Includes guides for 50 US districts and all 38 AP courses.</p></li>
     </ol>
     <div class="more-row">
@@ -96,7 +126,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Does Schoology automatically show my cumulative GPA?</h3><p>Usually no; most districts hide cumulative GPA or display it only inside SIS portals like PowerSchool or Infinite Campus.</p></div>
+      <div class="faq-item"><h3>Should I include non-academic electives in core GPA?</h3><p>Depends on your target college; many check core academic GPA separately.</p></div>
+      <div class="faq-item"><h3>Can I estimate how one class moves my overall GPA?</h3><p>Yes. Adjust the course grade inside the calculator to see the exact delta.</p></div>
+      <div class="faq-item"><h3>Is it free?</h3><p>Yes. Free from the Chrome Web Store.</p></div>
+      <div class="faq-item"><h3>Are my grades uploaded online?</h3><p>No. All grade math runs locally inside Chrome.</p></div>
+      <div class="faq-item"><h3>Does it work on Chromebooks?</h3><p>Yes. Native ChromeOS support.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into related guides.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../schoology/lausd-grade-calculator/"><span class="dir-name">Los Angeles Unified (LAUSD)</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../schoology/houston-isd-grade-calculator/"><span class="dir-name">Houston ISD</span><span class="dir-meta"></span></a>
